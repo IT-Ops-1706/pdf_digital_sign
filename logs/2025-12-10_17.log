@@ -1,8 +1,0 @@
-{"type": "request_start", "request_id": "blank (1).pdf_171851_556094", "filename": "blank (1).pdf", "file_size": 45618, "status": "processing", "timestamp": "2025-12-10T17:18:51.556909"}
-{"type": "request_complete", "request_id": "blank (1).pdf_171851_556094", "filename": "blank (1).pdf", "success": true, "processing_time_seconds": 2.51, "status": "success", "timestamp": "2025-12-10T17:18:54.065195"}
-{"type": "request_start", "request_id": "document.pdf_174938_757806", "filename": "document.pdf", "file_size": 235558, "status": "processing", "timestamp": "2025-12-10T17:49:38.758410"}
-{"type": "request_complete", "request_id": "document.pdf_174938_757806", "filename": "document.pdf", "success": true, "processing_time_seconds": 0.39, "status": "success", "timestamp": "2025-12-10T17:49:39.155333"}
-{"type": "request_start", "request_id": "document.pdf_175415_608918", "filename": "document.pdf", "file_size": 215900, "status": "processing", "timestamp": "2025-12-10T17:54:15.610425"}
-{"type": "request_complete", "request_id": "document.pdf_175415_608918", "filename": "document.pdf", "success": true, "processing_time_seconds": 0.39, "status": "success", "timestamp": "2025-12-10T17:54:15.999434"}
-{"type": "request_start", "request_id": "document.pdf_175436_821057", "filename": "document.pdf", "file_size": 215900, "status": "processing", "timestamp": "2025-12-10T17:54:36.821913"}
-{"type": "request_complete", "request_id": "document.pdf_175436_821057", "filename": "document.pdf", "success": true, "processing_time_seconds": 0.29, "status": "success", "timestamp": "2025-12-10T17:54:37.113317"}

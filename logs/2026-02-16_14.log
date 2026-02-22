@@ -1,4 +1,0 @@
-{"type": "request_start", "request_id": "SS-33474.pdf_143456_160249", "filename": "SS-33474.pdf", "file_size": 7788213, "status": "processing", "timestamp": "2026-02-16T14:34:56.166654"}
-{"type": "request_complete", "request_id": "SS-33474.pdf_143456_160249", "filename": "SS-33474.pdf", "success": true, "processing_time_seconds": 2.65, "status": "success", "timestamp": "2026-02-16T14:34:58.819369"}
-{"type": "request_start", "request_id": "SS-33474.pdf_144002_777689", "filename": "SS-33474.pdf", "file_size": 7788213, "status": "processing", "timestamp": "2026-02-16T14:40:02.782713"}
-{"type": "request_complete", "request_id": "SS-33474.pdf_144002_777689", "filename": "SS-33474.pdf", "success": true, "processing_time_seconds": 2.58, "status": "success", "timestamp": "2026-02-16T14:40:05.367820"}
