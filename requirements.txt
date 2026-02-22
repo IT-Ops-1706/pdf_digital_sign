@@ -1,0 +1,35 @@
+# PDF Signing Utility Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+pywin32>=305
+endesive>=2.0.11
+cryptography>=41.0.0
+PyPDF2>=3.0.0
+attrs>=21.0.0
+
+# PDF Digital Signing API Requirements
+# Install with: pip install -r requirements-api.txt
+
+# Core PDF signing dependencies
+endesive>=2.0.0
+cryptography>=41.0.0
+pywin32>=305
+PyPDF2>=3.0.0
+
+# Image processing for signature appearance
+Pillow>=10.0.0
+
+# FastAPI and web server dependencies
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Pydantic for data models
+pydantic>=2.0.0
+
+# Async HTTP client for testing
+aiohttp>=3.9.0
+
+# Additional utilities
+python-dotenv>=1.0.0
