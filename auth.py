@@ -16,6 +16,11 @@ logger = logging.getLogger(__name__)
 # Initialize security scheme for Bearer token authentication
 bearer_scheme = HTTPBearer(auto_error=False)
 
+# subject = SANDEEP LAXMAN CHAVAN
+# serial_number = 6249B0B6
+# sha1_hash = 3273A58058EEA11C78F4E6BB18AA08535FEAA925
+# container_name = 1A43CB16-8930-4CCA-8E74-CD08C7404ECC
+# email = 
 
 def require_api_key(
     credentials: Optional[HTTPAuthorizationCredentials] = Depends(bearer_scheme)
