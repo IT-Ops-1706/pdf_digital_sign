@@ -1,0 +1,54 @@
+My "Personal"
+================ Certificate 0 ================
+Serial Number: 755d2066100daa3f5a10550825d043ce
+Issuer: CN=localhost, E=digital@scmcube.in, O=SCMCube Technologies
+ NotBefore: 08-04-2026 13:43
+ NotAfter: 08-04-2027 13:43
+Subject: CN=localhost, E=digital@scmcube.in, O=SCMCube Technologies
+Possible Root Certificate: Subject matches Issuer, but Signature check fails: c000a000
+Cert Hash(sha1): ed26d51a719c1b711b0791589a3f3df4673eddfe
+  Key Container = SCM Cube Certificate
+  Unique container name: 2dfa409f2d73306f1437fabe6cffa976_9578abfb-ebb2-4a14-9328-82c73e22f3e6
+  Provider = Microsoft Enhanced Cryptographic Provider v1.0
+Private key is NOT exportable
+Encryption test passed
+
+================ Certificate 1 ================
+Serial Number: 4a48e7580259f8ec
+Issuer: CN=PantaSign Sub CA for DSC 2022, OID.2.5.4.51=Office No. 107, 1st floor, Saraswati Plaza, STREET=EK Road, Meerut, S=Uttar Pradesh, PostalCode=250002, OU=Certifying Authority, O=Pantagon Sign Securities Pvt. Ltd., C=IN
+ NotBefore: 28-03-2026 18:00
+ NotAfter: 28-03-2028 18:00
+Subject: CN=ARVIND KUMAR SINGH, E=ITHELPDESK@BABAJISHIVRAM.COM, Phone=9bb049be0bba599b52261a806cf675fa79f77cc11fb963130f20824730fd89de, OID.2.5.4.65=6aa63b731e405a8ef7c4701dd328c96a, SERIALNUMBER=a6513155414e2ac583c9393407cab4908417c530d4ba33c3e5dbf9dfe304eca0, OU=NA, O=BABAJI SHIVRAM CLEARING AND CARRIERS PRIVATE LIMITED, L=MUMBAI, STREET=420 4TH REX CHAMBERS PREMISES COOPERATIVE SOCIETY LTD WALCHAND HIRACHAND MARG MUMBAI MAHARASHTRA, S=MAHARASHTRA, PostalCode=400001, C=IN
+Non-root Certificate
+Cert Hash(sha1): a480d15257b9973523afda65c2bb3c2da59203b7
+  Key Container = 0D5B57D1-3637-4B01-B6EA-9B5103A8C127
+  Provider = HyperPKI HYP2003 CSP India v3.0
+Private key is NOT exportable
+ERROR: Could not verify certificate public key against private key
+
+================ Certificate 2 ================
+Serial Number: 5498eaeb3ceef45c
+Issuer: CN=PantaSign Sub CA for DSC 2022, OID.2.5.4.51=Office No. 107, 1st floor, Saraswati Plaza, STREET=EK Road, Meerut, S=Uttar Pradesh, PostalCode=250002, OU=Certifying Authority, O=Pantagon Sign Securities Pvt. Ltd., C=IN
+ NotBefore: 30-03-2026 11:59
+ NotAfter: 30-03-2028 11:59
+Subject: CN=ASHOK DEVKAJI GUNJAL, E=IT.SUPPORT@BABAJISHIVRAM.COM, Phone=35063e1507151c3db8c0b5ee1f1cf2bcfb669a9497fd44ffb2bc0ccd3b89d86d, OID.2.5.4.65=88b0cb0d20f7eb713d399498bc71dd11, SERIALNUMBER=32be542fd87c76b39d9aa99ade035f1fa88cb61d4a5533351c7a3b1dc2f14885, OU=NA, O=BABAJI SHIVRAM CLEARING AND CARRIERS PRIVATE LIMITED, L=MUMBAI, STREET=420 4TH REX CHAMBERS PREMISES COOPERATIVE SOCIETY LTD WALCHAND HIRACHAND MARG MUMBAI MAHARASHTRA, S=MAHARASHTRA, PostalCode=400001, C=IN
+Non-root Certificate
+Cert Hash(sha1): 8ea3b336a572a35d47595c3b5bddd518283a4aed
+  Key Container = CA692DA0-E41A-484A-880C-2414A4162CBE
+  Provider = HyperPKI HYP2003 CSP India v3.0
+Private key is NOT exportable
+ERROR: Could not verify certificate public key against private key
+
+================ Certificate 3 ================
+Serial Number: 69f5d50e6fd0e576
+Issuer: CN=PantaSign Sub CA for DSC 2022, OID.2.5.4.51=Office No. 107, 1st floor, Saraswati Plaza, STREET=EK Road, Meerut, S=Uttar Pradesh, PostalCode=250002, OU=Certifying Authority, O=Pantagon Sign Securities Pvt. Ltd., C=IN
+ NotBefore: 28-03-2026 18:00
+ NotAfter: 28-03-2028 18:00
+Subject: CN=ARVIND KUMAR SINGH, E=ITHELPDESK@BABAJISHIVRAM.COM, Phone=9bb049be0bba599b52261a806cf675fa79f77cc11fb963130f20824730fd89de, OID.2.5.4.65=6aa63b731e405a8ef7c4701dd328c96a, SERIALNUMBER=a6513155414e2ac583c9393407cab4908417c530d4ba33c3e5dbf9dfe304eca0, OU=NA, O=BABAJI SHIVRAM CLEARING AND CARRIERS PRIVATE LIMITED, L=MUMBAI, STREET=420 4TH REX CHAMBERS PREMISES COOPERATIVE SOCIETY LTD WALCHAND HIRACHAND MARG MUMBAI MAHARASHTRA, S=MAHARASHTRA, PostalCode=400001, C=IN
+Non-root Certificate
+Cert Hash(sha1): 11c0bd30d5a0f31ad60b145c186b462f8f6f0222
+  Key Container = 135C741B-4AEA-4FC7-B843-2EC42254B529
+  Provider = HyperPKI HYP2003 CSP India v3.0
+Private key is NOT exportable
+ERROR: Could not verify certificate public key against private key
+CertUtil: -store command completed successfully.

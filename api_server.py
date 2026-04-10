@@ -88,15 +88,15 @@ def main():
     """)
     
     print("Starting server...")
-    print("API Documentation: http://localhost:8001/docs")
-    print("Health Check: http://localhost:8001/health")
-    print("Configuration: http://localhost:8001/config")
+    print("API Documentation: http://localhost:8005/docs")
+    print("Health Check: http://localhost:8005/health")
+    print("Configuration: http://localhost:8005/config")
     print("\nPress CTRL+C to stop the server\n")
     
     uvicorn.run(
         "api_server:app",
-        host="0.0.0.0",
-        port=8001,
+        host="127.0.0.1",
+        port=8005,
         reload=False,  # Set to True for development
         log_level="info"
     )
